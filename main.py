@@ -7,7 +7,7 @@ The line is at most 280 characters of UTF-8 text.
 
 import os
 
-LINE = "Wake to Bromo's sea of mist at dawn, eat rendang in Padang by noon, surf Uluwatu at sunset — one ticket, three lifetimes in Indonesia."
+LINE = "Bromo mist, Padang rendang, Uluwatu surf — three lifetimes, one Indonesia, none of them in a hurry."
 
 def main():
     text = LINE.strip()
